@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "imbalanced-learn>=0.14.2",
     "imblearn>=0.0",
     "ipykernel>=7.3.0",
     "jupyter>=1.1.1",

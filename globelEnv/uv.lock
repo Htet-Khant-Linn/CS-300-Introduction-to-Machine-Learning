@@ -609,6 +609,7 @@ name = "globelenv"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "imbalanced-learn" },
     { name = "imblearn" },
     { name = "ipykernel" },
     { name = "jupyter" },
@@ -623,6 +624,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "imbalanced-learn", specifier = ">=0.14.2" },
     { name = "imblearn", specifier = ">=0.0" },
     { name = "ipykernel", specifier = ">=7.3.0" },
     { name = "jupyter", specifier = ">=1.1.1" },
